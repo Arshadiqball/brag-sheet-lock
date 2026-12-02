@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "math club",
+    "tutoring",
+    "soccer",
+    "library desk"
+  ],
+  "picked": [
+    "math club",
+    "tutoring",
+    "soccer"
+  ]
+}
